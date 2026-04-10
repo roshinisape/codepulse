@@ -1,0 +1,101 @@
+/* src/pages/NotFound.css */
+
+.not-found-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  width: 100%;
+  background: radial-gradient(circle at center, #1a202c 0%, #0b0f19 100%);
+  color: #f7fafc;
+  margin: 0;
+  padding: 1.5rem;
+  overflow: hidden;
+  text-align: center;
+}
+
+.not-found-content {
+  max-width: 600px;
+  width: 100%;
+  padding: 2.5rem;
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.not-found-title {
+  font-size: clamp(6rem, 15vw, 10rem);
+  font-weight: 800;
+  line-height: 1;
+  margin: 0;
+  background: linear-gradient(135deg, #7e22ce 0%, #ec4899 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  filter: drop-shadow(0 0 15px rgba(126, 34, 206, 0.3));
+}
+
+.not-found-subtitle {
+  font-size: clamp(1.5rem, 5vw, 2.5rem);
+  font-weight: 700;
+  margin: 0;
+  color: #fff;
+}
+
+.not-found-text {
+  font-size: clamp(1rem, 3vw, 1.1rem);
+  color: #a0aec0;
+  margin-bottom: 1.5rem;
+  line-height: 1.6;
+}
+
+.not-found-btn {
+  display: inline-block;
+  padding: 1rem 2.5rem;
+  background: linear-gradient(135deg, #3b82f6 0%, #06b6d4 100%);
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(6, 182, 212, 0.2);
+}
+
+.not-found-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(6, 182, 212, 0.4);
+  filter: brightness(1.1);
+}
+
+/* Tablet responsiveness */
+@media (max-width: 768px) {
+  .not-found-content {
+    padding: 2rem;
+    max-width: 500px;
+  }
+}
+
+/* Mobile responsiveness */
+@media (max-width: 480px) {
+  .not-found-wrapper {
+    padding: 1rem;
+  }
+  
+  .not-found-content {
+    padding: 1.5rem;
+    gap: 0.8rem;
+  }
+
+  .not-found-btn {
+    width: 100%;
+    padding: 1rem;
+    font-size: 1.1rem;
+  }
+}
